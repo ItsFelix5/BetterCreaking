@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "bettercreaking",
+  "version": "${version}",
+  "name": "BetterCreaking",
+  "license": "MIT",
+  "icon": "assets/bettercreaking/textures/block/resin_sensor_active.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["bettercreaking.Main"],
+    "client": ["bettercreaking.Client"]
+  },
+  "mixins": ["bettercreaking.mixins.json"],
+  "depends": {
+    "fabric-api": "*"
+  }
+}

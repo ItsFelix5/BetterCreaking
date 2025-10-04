@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": "minecraft:creaking_heart",
+    "X": "minecraft:observer",
+    "C": "minecraft:resin_clump",
+    "O": "minecraft:resin_brick"
+  },
+  "pattern": [
+    "COC",
+    "O#O",
+    "CXC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "bettercreaking:resin_sensor"
+  }
+}

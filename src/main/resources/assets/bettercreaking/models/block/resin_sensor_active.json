@@ -1,0 +1,6 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "bettercreaking:block/resin_sensor_active"
+  }
+}

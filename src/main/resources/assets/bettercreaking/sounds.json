@@ -1,0 +1,14 @@
+{
+  "ambience": {
+    "sounds": [
+      "bettercreaking:wind1",
+      "bettercreaking:wind2",
+      "bettercreaking:wind3",
+      "bettercreaking:tock",
+      "bettercreaking:creak",
+      "bettercreaking:ambience",
+      "bettercreaking:sound",
+      "bettercreaking:squeak"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "activated=false": { "model": "bettercreaking:block/resin_sensor" },
+    "activated=true": { "model": "bettercreaking:block/resin_sensor_active" }
+  }
+}
