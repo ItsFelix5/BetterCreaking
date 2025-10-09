@@ -12,6 +12,7 @@
     "HeartRecipeDisabler"
   ],
   "client": [
+    "ClientWorldMixin",
     "FogRendererMixin",
     "LightmapTextureManagerMixin",
     "WorldRendererMixin"
